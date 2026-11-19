@@ -1,3 +1,5 @@
 font-family = HackGen Console NF
 font-size = 13
 scrollback-limit = 104857600
+# herdr の alt+1..9（サイドバーの n 番目の agent へ飛ぶ）などを届けるため、左の option を alt として送る
+macos-option-as-alt = left
