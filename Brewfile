@@ -36,8 +36,6 @@ brew "tesseract"
 brew "ghostscript"
 # Distributed revision control system
 brew "git"
-# Agent multiplexer that lives in your terminal
-brew "herdr"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # New file format for still image compression

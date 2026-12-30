@@ -70,7 +70,7 @@ macOS only:
   speakers to agy's voice mode on agent-host. The `agent-host` entry in the SSH
   config runs it as `LocalCommand` to start `agy mic-serve` (127.0.0.1:4713) if
   it is not running, and forwards it to agent-host port 24713 with
-  `RemoteForward`. Any connection to agent-host, including herdr's, carries it;
+  `RemoteForward`. Any connection to agent-host carries it;
   a second connection warns that the forward failed and connects without it.
   The first `agy mic-serve` asks for microphone access for the terminal app
 

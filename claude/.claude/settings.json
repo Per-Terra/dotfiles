@@ -35,19 +35,5 @@
       "Bash(defuddle:*)"
     ]
   },
-  "cleanupPeriodDays": 3650,
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "^(startup|resume|clear|compact|fork)$",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash '/Users/riku/.claude/hooks/herdr-agent-state.sh' session",
-            "timeout": 10
-          }
-        ]
-      }
-    ]
-  }
+  "cleanupPeriodDays": 3650
 }
