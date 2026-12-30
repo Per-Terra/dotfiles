@@ -23,11 +23,7 @@
   "editorMode": "normal",
   "switchModelsOnFlag": true,
   "fileCheckpointingEnabled": true,
-  "remoteControlAtStartup": true,
-  "crossSessionInbound": "accept",
   "autoDreamEnabled": true,
-  "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true,
   "promptSuggestionEnabled": false,
   "autoMode": {
     "allow": [
