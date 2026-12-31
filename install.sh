@@ -113,8 +113,7 @@ install_tpm() {
 # Note: "gh" is the stow package for GitHub CLI config (~/.config/gh/config.yml),
 # not the gh command itself (installed above via apt/brew).
 COMMON_PACKAGES=(zsh sheldon git ssh ghostty tmux ccstatusline yt-dlp husky claude gh mise)
-# "mic" lends this Mac's mic and speakers to agy on agent-host when ssh connects (see ssh config)
-MACOS_PACKAGES=(karabiner mic)
+MACOS_PACKAGES=(karabiner)
 # "obsidian" is a WSL wrapper for the Windows Obsidian CLI (Obsidian.com)
 LINUX_PACKAGES=(obsidian)
 
